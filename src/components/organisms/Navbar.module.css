@@ -1,19 +1,51 @@
 .navbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 1.5rem;
-  height: 60px;
-  color: #fff;
-
   position: fixed;
   top: 0;
+  left: 0;
   z-index: 100;
-  gap: 1rem;
+  padding: 1rem 1.5rem;
+  color: #fff;
+}
+
+.menu {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.popupLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.25rem;
+  background: rgb(0 0 0 / 80%);
+  backdrop-filter: blur(2px);
+  box-shadow: 0 12px 30px rgb(0 0 0 / 28%);
+  opacity: 0;
+  transform: translateY(-4px);
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    visibility 0.2s ease;
+}
+
+.menu:hover .popupLinks,
+.menu:focus-within .popupLinks {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+  pointer-events: auto;
 }
 
 @media (max-width: 480px) {
   .navbar {
-    padding: 0 1rem;
+    padding: 1rem;
   }
 }

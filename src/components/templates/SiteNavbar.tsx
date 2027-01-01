@@ -4,7 +4,7 @@ import { Navbar } from "../organisms/Navbar";
 /** Default links for this app's MFE topology. */
 const SITE_LINKS: NavLinkDef[] = [
   { to: "/dupligrid", label: "Dupligrid" },
-  { to: "/css-is-awesome", label: "CSS is awesome" },
+  { to: "/zano-press", label: "CSS is awesome" },
   { to: "/vocab", label: "Vocab" },
 ];
 
@@ -21,7 +21,7 @@ export interface SiteNavbarProps {
  * Module Federation remote: navbar/Navbar
  */
 export default function SiteNavbar({
-  title = "Zano",
+  title = "zano",
   logoSrc,
   links = SITE_LINKS,
 }: SiteNavbarProps) {
