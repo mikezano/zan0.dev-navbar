@@ -9,7 +9,7 @@ export interface NavbarProps {
   links: NavLinkDef[];
 }
 
-export function Navbar({ title = "My App", logoSrc, links }: NavbarProps) {
+export function Navbar({ title, logoSrc, links }: NavbarProps) {
   return (
     <nav className={styles.navbar} aria-label="site navigation">
       <div className={styles.menu}>

@@ -11,8 +11,9 @@ interface NavBrandProps {
 export function NavBrand({ title, logoSrc }: NavBrandProps) {
   return (
     <Link to="/" className={styles.brand}>
+      <span style={{ color: "white" }}>☰</span>
       {logoSrc && <BrandLogo src={logoSrc} alt={title} />}
-      <BrandTitle title={title} />
+      {title && <BrandTitle title={title} />}
     </Link>
   );
 }

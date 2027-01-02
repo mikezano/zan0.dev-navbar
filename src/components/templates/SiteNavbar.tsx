@@ -21,7 +21,7 @@ export interface SiteNavbarProps {
  * Module Federation remote: navbar/Navbar
  */
 export default function SiteNavbar({
-  title = "zano",
+  title,
   logoSrc,
   links = SITE_LINKS,
 }: SiteNavbarProps) {
